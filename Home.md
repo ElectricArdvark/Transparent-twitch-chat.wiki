@@ -1,1 +1,1 @@
-Welcome to the Transparent-twitch-chat wiki!
+[Release notes](https://github.com/ElectricArdvark/Transparent-twitch-chat/wiki/Release-Notes)
