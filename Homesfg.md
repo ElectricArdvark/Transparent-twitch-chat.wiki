@@ -1,1 +1,0 @@
-[Release notes](https://github.com/ElecdfgtricArdvark/Transparent-twitch-chat/wiki/Release-Notes)
